@@ -6,8 +6,10 @@ using System.Threading.Tasks;
 
 namespace C_Sharp2026
 {
+    /*
     internal class InteriTanceMain
     {
+        
         private static void Main(string[] args)
         {
             /*
@@ -35,7 +37,7 @@ namespace C_Sharp2026
 
             Console.WriteLine();
 
-            */
+            //
 
             //問題３
             Console.WriteLine("問題３");
@@ -57,4 +59,5 @@ namespace C_Sharp2026
             humanSeki.sekiSelfIntroduction();
         }
     }
+        */
 }

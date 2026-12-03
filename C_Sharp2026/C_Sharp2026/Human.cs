@@ -145,6 +145,5 @@ namespace C_Sharp2026
 
             Console.WriteLine("もし目的地が{0}km先にあった場合、わたしなら徒歩で{1}時間、ランニングで{2}時間でたどり着けます",km,arrivalW,arrivalR);
         }
-        
     }
 }
