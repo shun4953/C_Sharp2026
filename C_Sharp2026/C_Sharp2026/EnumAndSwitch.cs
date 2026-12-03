@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace C_Sharp2026
 {
+    /*
     internal class EnumAndSwitch
     {
         public enum DayOfWeek
@@ -256,4 +257,5 @@ namespace C_Sharp2026
             
         }
     }
+    */
 }
