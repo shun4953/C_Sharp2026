@@ -50,5 +50,15 @@ namespace C_Sharp2026
         {
             return new string[] { "生息域" };
         }
+
+        public void FichBaseFunction()
+        {
+            Console.WriteLine("これはFishBaseです。");
+        }
+
+        interface FishLength
+        {
+            void FishLengthFunction();
+        }
     }
 }
